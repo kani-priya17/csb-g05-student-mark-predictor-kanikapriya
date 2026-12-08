@@ -1,0 +1,62 @@
+### 📒 HAND BOOK - STUDENT MARK PREDICTOR
+
+*1. One Line:*
+Previous mark + Study Hours + Attendance vachu next mark predict panra program.
+
+*2. Formula - Manapaadam pannu:*
+Total = 5 Subjects Sum
+Average = Total / 5
+Predicted = (Average x 0.6) + (Study Hours x 4) + (Attendance x 0.1)
+*3. Grade Table - Idhu than mukkiyam:*
+Mark	Grade
+90+	A+
+80+	A
+70+	B
+60+	C
+35+	D - Pass
+<35	F - Fail
+*4. Mukkiya Concepts - 3 Mark Question:*
+
+*Struct:* Different type data va onna vachikuradhu.
+struct Student { char name[50]; int roll; float total; };
+*Function:* Oru vela seira code block.
+float predictMark(float avg, float h, float a)
+*Array:* Same type la neraya values.
+struct Student s[20];
+*Loop:* Thirumba thirumba odura code.
+while(1) { ... }
+*5. Short Code - Exam ku (10 lines la):*
+#include <stdio.h>
+int main() {
+  float t,e,m,s,so,h,a,total,avg,pre;
+  scanf("%f%f%f%f%f", &t,&e,&m,&s,&so);
+  scanf("%f%f", &h,&a);
+  total = t+e+m+s+so;
+  avg = total/5;
+  pre = (avg*0.6)+(h*4)+(a*0.1);
+  printf("Predicted: %.2f", pre);
+  return 0;
+}
+*6. Full Code ku:* GitHub la `main.c` paaru - Book la ezhudha full code adhu than.
+
+*7. Viva - 5 Questions Mattum Padicha Podhum:*
+
+1.  *Struct enna?* -> Different data va onna serthu vachikuradhu.
+2.  *scanf enna?* -> Input vaanga.
+3.  *printf enna?* -> Output kaata.
+4.  *`%.2f` enna?* -> 2 decimal la float kaata.
+5.  *Formula enna?* -> `(Avg_0.6)+(Hours_4)+(Att*0.1)`
+
+*8. Output Example:*
+Total: 350.00
+Average: 70.00
+Predicted: 67.00
+Grade: C
+*9. Conclusion - 2 Lines:*
+Program successful ah run aachu. Real life la school la use pannalam.
+
+---
+
+Idha *2 page la* mudichidalam. Exam hall ku munnadi idha mattum paatha podhum!
+
+Unakku *Recipe Idea Finder ku kooda Hand Book* venuma?
